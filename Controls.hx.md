@@ -1,5 +1,7 @@
 ## Controls Static Class
 
+####[CLICK HERE FOR FLASH DEMO](http://johndimi.github.io/djFlixel/examples/ControlsDemo.swf)
+
 You can access this from everywhere in your codebase
 with the static class `Controls`
 

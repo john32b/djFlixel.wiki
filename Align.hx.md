@@ -68,6 +68,7 @@ Aligns a set of objects on an horizontal line.
 * **X**:`Float` Line X coordinates
 * **Y**:`Float` Line Y coordinates
 * **Width**:`Float` Width of the line. ( **0** to autoset width from X to the rest of the screen ) ( **-1** for a screen centered line )
+
 ![](https://i.imgur.com/s9jl8cb.png)
 * **Elements**:`Array<FlxObject>` An Array with the elements to be aligned. It can be just one element
 * **Align**:`String` Type of alignment. Supported : `center, left, right, justify`

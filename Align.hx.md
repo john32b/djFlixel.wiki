@@ -20,6 +20,24 @@ Aligns an object using the screen viewport as a guide
 * **padding**:`Float`, Optional padding from the edges in pixels
 * **return**:`FlxObject` Returns the object aligned
 
+## XAxis( obj, guide, type, offset )
+Aligns an object Horizontally using another object as a guide
+
+![XAxis](https://i.imgur.com/FCujGWw.png)
+* **obj**:`FlxObject` The object to be aligned
+* **guide**:`FlxObject` The object to use as a guide
+* **type**:`String` center | left | right
+* **offset**:`Float` Optional Offset in pixels, will be added to the final position
+
+## YAxis( obj, guide, type, offset )
+Aligns an object Verically using another object as a guide
+
+![YAxis](https://i.imgur.com/6Lau5ho.png)
+* **obj**:`FlxObject` The object to be aligned
+* **guide**:`FlxObject` The object to use as a guide
+* **type**:`String` top | center | bottom
+* **offset**:`Float` Optional Offset in pixels, will be added to the final position
+
 
 ## left( obj, guide, offsetX, offsetY )
 Places an object at the left of another object

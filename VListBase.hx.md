@@ -66,7 +66,7 @@ Reveals one element at the top . Actual elements will go down! Returns if it act
 
 Animates the elements on screen using parameters found in the `styleB` object.
 **Automatically** places the elements to their off positions 
-**NOTE**: You don't have to call this function in order for the elements to be visible after the add the list to the screen.
+**NOTE**: You don't have to call this function in order for the elements to be visible after adding the list to the screen.
 
 - `focusAfter:Bool` :  True will auto call focus() when the animation sequence is complete. **[Default = true]**
 - `onComplete:Void->Void`: Will call this function when the animation sequence is complete. **[Default = null]**

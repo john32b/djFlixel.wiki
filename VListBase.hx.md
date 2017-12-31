@@ -14,8 +14,26 @@ A general purpose list box that handles custom sprites in a **vertical scrollabl
 Creating a `VListBase`, declare the **data type** and **element type** and then provide a data source. That's it. The list is ready to be scrolled up and down using the `scrollUpOne()` and `scrollDownOne()` functions. 
 The element data is stored sequentially in an array and will use that data to create elements as needed. All sprites that go inside of the list **MUST** implement interface `IListItem`.Elements that scroll out of the view can be stored in a customizable pooling system to be reused or recycled, *( depending on the pool mode )*
 
+
+### Child Items
+A quick example for a simple item that can go inside a list:
+```haxe
+class ListElement extends FlxText implements IListItem<String>
+{
+ public function setData(data:String):Void { 
+  text = data;
+ }
+ public function isSame(data:String):Bool {
+  return data == text;
+ }
+ // Fill the other interface fields ->
+ // ..
+ // ..
+}
+```
+
 ----
-# FUNCTIONS
+## FUNCTIONS
 
 ### `Constructor`
 

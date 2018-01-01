@@ -5,7 +5,7 @@ Data representation of menu items that go inside a `PageData`. This is just the 
 Setting `SID` to menu items is optional but you should do so if you want to handle them from menu callbacks ( `FlxMenu` and `VListMenu` will give the actual menu item in the callback function so you can read from it etc )
 
 
-### Properties
+## Properties
 
 - `UID:Int` A unique Int **ID**, **auto-generated** on creation
 - `SID:String` A unique String **ID**, this is user set
@@ -17,8 +17,7 @@ Setting `SID` to menu items is optional but you should do so if you want to hand
 - `data:Dynamic` An dynamic object holding data for the various types. You can **read from this object** and get the field you need.
 
 
-### Functions
-
+## Functions
 
 ### `Constructor()`
 
@@ -49,28 +48,32 @@ var item = new MItemData("Sound Status", {
 - `type:String` => will be written to `MItemData.type`
 - **ANYTHING ELSE** => will be copied to `MItemData.data` field so you can add custom fields that you can retrieve later.
 
---
+---
 
 ### `type : "label"`
 Unselectable plain text.
 
 **Extra Parameters** :: NONE
 
+---
 
 ### `type : "link"`
 Text that can be selected and trigger a functionality. There is special metadata that can be inserted at the beginning of the `SID`. Any special metadata prefix is going to be processed and then removed from the final `SID`
 *e.g.:*  An `SID` of`!delete` will become `delete` after initialization
 
-**Prefixes** for `link` that must go at the start of the `SID`::
+⇒  **Prefixes** for `link` that must go at the start of the `SID`::
 
 - `!` : This link will present a **page with a custom question**, confirming the action. e.g. `SID="!delete"
 - `#`: This link will present a **popup with a custom question,** confirming the action
 - `@`: Links to other Pages. Requests the `FlxMenu` to go to the page with the same name as the `SID`. *e.g:* `SID="@options`, when selected will request to show the page `options`
 
-**No prefix** Any other `SID` with no prefixes will callback the `SID` back to the user callback function normally.
+⇒ **No prefix** Any other `SID` with no prefixes will callback the `SID` back to the user callback function normally.
 
-**Extra Parameters** :: NONE
+**Extra Parameters** ::
 
+- `callback:Void->Void` : If set will call this function when triggered
+
+---
 
 ### `type : "slider"`
 Label text and a number selection from a range. Increments can be custom, so you can choose to increment by 1 or by 0.023 etc.
@@ -81,6 +84,7 @@ Label text and a number selection from a range. Increments can be custom, so you
 -  `current:Float` Stores the currently selected number. You can read this value to get what is selected from the slider. **[Default to lowest range]**
 - `set:Float` The step increment when menu item gets a `left/right` trigger from controls. **[Default = 1]**
 
+---
 
 ### `type : "toggle"`
 Label text and a toggle box that has two states, On/Off.
@@ -89,7 +93,7 @@ Label text and a toggle box that has two states, On/Off.
 
 - `current:Bool` The toggled selected state of the item `True/False` **[Default = false]**
 
-
+---
 
 ### `type : "oneof"`
 Label Text and a string selection from a pool of available strings to choose from
@@ -99,5 +103,3 @@ Label Text and a string selection from a pool of available strings to choose fro
  - `pool:Array<String>`: The available elements to select from. *e.g. :* `["one","two","three"]`
  - `current:Int`: The Index of the currently selected element from the `pool` array. **[Default = 0]**
  
-
-

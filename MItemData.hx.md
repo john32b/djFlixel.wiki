@@ -47,8 +47,9 @@ var item = new MItemData("Sound Status", {
 - `selectable:Bool` => will be written to `MItemData.selectable` 
 - `sid:String` => will be written to `MItemData.SID`
 - `type:String` => will be written to `MItemData.type`
+- **ANYTHING ELSE** => will be copied to `MItemData.data` field so you can add custom fields that you can retrieve later.
 
----
+--
 
 ### `type : "label"`
 Unselectable plain text.

@@ -28,7 +28,7 @@ Creating a Menu Item can be done directly but it is preferred to do so with from
   - `parameters:Dynamic` : Here goes definition about what type of menu item to create. the `type` field here is mandatory and every type has various other fields that can read and set data from. Check below for more information.
 
 *example:*
-```
+```haxe
 /* Creates a checkbox */
 var item = new MItemData("Sound Status", {
 	type:"toggle", 
@@ -50,13 +50,13 @@ var item = new MItemData("Sound Status", {
 
 ---
 
-### `type = "label"`
+### `type : "label"`
 Unselectable plain text.
 
 **Extra Parameters** :: NONE
 
 
-### `type = "link"`
+### `type : "link"`
 Text that can be selected and trigger a functionality. There is special metadata that can be inserted at the beginning of the `SID`. Any special metadata prefix is going to be processed and then removed from the final `SID`
 *e.g.:*  An `SID` of`!delete` will become `delete` after initialization
 
@@ -71,7 +71,7 @@ Text that can be selected and trigger a functionality. There is special metadata
 **Extra Parameters** :: NONE
 
 
-### `type = "slider"`
+### `type : "slider"`
 Label text and a number selection from a range. Increments can be custom, so you can choose to increment by 1 or by 0.023 etc.
 
 **Extra Parameters** :: 
@@ -81,7 +81,7 @@ Label text and a number selection from a range. Increments can be custom, so you
 - `set:Float` The step increment when menu item gets a `left/right` trigger from controls. **[Default = 1]**
 
 
-### `type = "toggle"`
+### `type : "toggle"`
 Label text and a toggle box that has two states, On/Off.
 
 **Extra Parameters** :: 
@@ -90,7 +90,7 @@ Label text and a toggle box that has two states, On/Off.
 
 
 
-### `type = "oneof"`
+### `type : "oneof"`
 Label Text and a string selection from a pool of available strings to choose from
 
 **Extra Parameters** :: 

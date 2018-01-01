@@ -33,6 +33,7 @@ page.add("Do something", {type:"link", sid:"item_link"});
 Creating a PageData, you can pass two optional parameters :
 
 ⇒ **`SID:String`** :  The unique string ID of the page. It can be auto-generated but you should give it a name if you want to handle callback data regarding pages
+
 ⇒ **`params:Dynamic`** : An object where you can pass many secondary parameters like:
 
   - `title:String` : Page title, in most cases if a page has a title, it will be displayed

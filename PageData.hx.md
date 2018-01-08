@@ -2,14 +2,15 @@
 
 An object holding menu page information and data for use in `VListMenu` and `FlxMenu`
 
-A **Page** is a collection of `MItemData` objects (menu items). The page stores the items serially in an `array` as well as some other metadata information about the page itself, like page Title, Style and behaviors. `VListMenu` is responsible for getting page data and creating a menu based on that data.
+A **Page** is a collection of [`MItemData`](MItemData.hx) objects (menu items). The page stores the items serially in an `Array` as well as some other metadata information about the page itself, like page Title, Style and behaviors. [`VListMenu`](VListMenu.hx) is responsible for getting page data and creating a menu based on that data.
 
-**See `MItemData`** for the various menu types a page can hold.
+**See [`MItemData`](MItemData.hx)** for the various menu types a page can hold.
 
 ### Use Example
 
 This will create a page with an **SID** of `pageMain`, it will set a title and description to it, in case the menu wants to display them.
-**Three** items will be added to the page. A number selector, a toggle and a link. From then, the page object is ready to be passed to a `VListNav` or `FlxMenu` which will create a list object representing the data in the page.
+**Three** items will be added to the page. A number selector, a toggle and a link. From then, the page object is ready to be passed to a [`VListMenu`](VListMenu.hx)
+ or [`FlxMenu`](FlxMenu.hx) which will create a list object representing the data in the page.
 
 ```haxe
 var page = new PageData("pageMain", {
@@ -22,7 +23,7 @@ page.add("Checkbox test", {type:"toggle", sid:"item_toggle"});
 page.add("Do something", {type:"link", sid:"item_link"});
 ```
 
-*The above example when rendered in a `VListMenu`* :
+*The above example when rendered in a [`VListMenu`](VListMenu.hx)* :
 
 ![Above example when rendered in VListMenu](https://i.imgur.com/H4u6nt5.gif)
 
@@ -45,7 +46,7 @@ Creating a PageData, you can pass two optional parameters :
 The main function for adding menu items to the page. With this function you can add any menu item type.
 
 - `label:String` : The text label of the menu item
-- `parameters:Dynamic` :  Whatever you put here will be pushed to the`MItemData` Check the [MItemData Page](https://github.com/johndimi/djFlixel/wiki/MItemData.hx#constructor) for more info about creating menu items.
+- `parameters:Dynamic` :  Whatever you put here will be pushed to the`MItemData` Check the [MItemData Wiki Page](https://github.com/johndimi/djFlixel/wiki/MItemData.hx#constructor) for more info about creating menu items.
 - `return:MItemData` : The new menu item that was created, in case you need it
 
 ### `link(label, SID, description, Callback):MItemData`
@@ -116,9 +117,4 @@ Swap positions of two menu items in the array set.
 - `styleMenu:Dynamic`: Fields from this object will **override** the current `FlxMenu` menu style. You can just alter a few fields, or create an entirely new style object and put it here. **The object must conform to `StyleVLMenu`**.
 - `lockNavigation:Bool`: If true the page cannot send a `back` request *( by pressing the back button )* This is very useful in pages where you need to have an answer.
 - `cursorStart:String` : The `SID` of the menu item to always highlight when going into this page
-- `initFire:Bool`: If `true`will fire a `change` event on all menu items whenever this page gets onScreen. **Really Useful** when the menu items are attached to a change event listener and you need to initialize them quickly
-
-
-
-
-
+- `initFire:Bool`: If `true`will fire a `change` event on all menu items whenever this page gets onScreen. **Really Useful** when the menu items are attached to a change event listener and you need to initialize them quickly. **NOTE**: you can set an item with `noInit` to skip initialization

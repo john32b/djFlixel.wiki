@@ -1,6 +1,7 @@
 
 ## VListNav
-Extends `VListBase` and adds cursor navigation to the elements of the list. 
+
+`VListNav` *extends* [`VListBase`](VListBase.hx) and adds navigation and interaction to the menu items.
 
 ![imgDemo](https://i.imgur.com/8zCJSTY.gif)
 
@@ -119,7 +120,6 @@ This is to support more complex items, like **disabled** menu items used in `Flx
 
 ### `cursor:FlxSprite` **[READONLY]**
 The cursor sprite (if any) sometimes useful if you want to do extra things with it
-
 
 
 

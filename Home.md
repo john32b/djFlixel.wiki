@@ -44,26 +44,19 @@ The best way to set up a new project ready to go is to copy the **template** pro
 - [**`CTRL.hx`**](CTRL.hx) Static class that offers control handling
 - **`SAVE.hx`** Static class that offers game saving/loading functionality
 
+**Featured objects** and tools that provide GUI related objects and utilites :
 
-### `djflixel/gui/..`
-Features objects and tools that provide GUI related objects and utilites.
+- **[`FlxMenu`](FlxMenu.hx)** , simple to use , full featured Menu System
 
-###  [FlxMenu](FlxMenu.hx) , simple to use , full featured Menu System
+- **[`FlxAutoText`](FlxAutoText.hx)**, versatile Autotype with tag support
 
-### Vertical List Menu Family
+- Vertical List Menu Family :
+	- [`VListBase`](VListBase.hx)
+	- [`VListNav`](VListNav.hx)
+	- [`VListMenu`](VListMenu.hx)
 
-- [`VListBase`](VListBase.hx)
-- [`VListNav`](VListNav.hx)
-- [`VListMenu`](VListMenu.hx)
-
-
-### `djflixel/tool/..`
-
-### `djflixel/fx/..`
-
-Various Sprite and Screen Effects. More info in the examples folder.
-
-- [SpriteEffects](SpriteEffects.hx)
+- Various Sprite and Screen Effects. More info in the examples folder.
+	- [`SpriteEffects`](SpriteEffects.hx)
 
 ## IN DEVELOPMENT
 

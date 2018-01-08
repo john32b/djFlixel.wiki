@@ -39,13 +39,14 @@ var item = new MItemData("Sound Status", {
 
 ## Item types and parameters fields in the constructor
 
-**NOTE** : All types have these extra parameters in common that you can declare in the `parameters` object in the constructor
+**NOTE** : All types have these **extra parameters in common** that you can declare in the `parameters` object in the constructor
 
 - `desc:String` => will be written to `MItemData.description`
 - `disabled:Bool` => will be written to `MItemData.disabled`
 - `selectable:Bool` => will be written to `MItemData.selectable` 
 - `sid:String` => will be written to `MItemData.SID`
 - `type:String` => will be written to `MItemData.type`
+- `noInit:Bool` => if true, this item will not fire on pages with `initFire` enabled
 - **ANYTHING ELSE** => will be copied to `MItemData.data` field so you can add custom fields that you can retrieve later.
 
 ---
@@ -82,7 +83,8 @@ Label text and a number selection from a range. Increments can be custom, so you
 
 - `pool:Array<Float>`Stores the range of the selector. **e.g. [0,10] will lock the number selection from 0 to 10*
 -  `current:Float` Stores the currently selected number. You can read this value to get what is selected from the slider. **[Default to lowest range]**
-- `set:Float` The step increment when menu item gets a `left/right` trigger from controls. **[Default = 1]**
+- `step:Float` The step increment when menu item gets a `left/right` trigger from controls. **[Default = 1]**
+-  `loop:Bool` if true then the value will loop at the limits
 
 ---
 
@@ -102,4 +104,4 @@ Label Text and a string selection from a pool of available strings to choose fro
 
  - `pool:Array<String>`: The available elements to select from. *e.g. :* `["one","two","three"]`
  - `current:Int`: The Index of the currently selected element from the `pool` array. **[Default = 0]**
- 
+ -  `loop:Bool` if true then the value will loop at the limits

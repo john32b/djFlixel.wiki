@@ -116,11 +116,7 @@ If true will try to scroll up and down using the mouse when the wheel is turned 
 **[DEFAULT = true]** 
   - **True**: Will push fire events everytime an element is triggered
   - **False**: Will send the fire event to the list item and that will be responsible for firing back the fire event. 
-This is to support more complex items, like **disabled** menu items used in `FlxMenu`
+      This is to support more complex items, like **disabled** menu items used in `FlxMenu`
 
 ### `cursor:FlxSprite` **[READONLY]**
 The cursor sprite (if any) sometimes useful if you want to do extra things with it
-
-
-
-

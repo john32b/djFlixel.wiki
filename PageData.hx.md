@@ -79,11 +79,11 @@ Gets a menu item by an SID
 - `return:MItemData` : The item found or `NULL` if no such item exists
 
 ### `getItemIndexWithField(field,check):Int`
- 
+
  Gets a menu item by searching for a specific field:
 
 - `field:String` : The field of the menu item to check 
--  `check:Dynamic` : The value of the field to check against
+- `check:Dynamic` : The value of the field to check against
 - `return:Int` : Item position in the array set of the page. -1 if nothing is found.
 
 *example:*
@@ -98,7 +98,7 @@ Swap positions of two menu items in the array set.
 
  - `index0:Int` :  The index of the first element
  - `index1:Int` :  The index of the second element
- 
+
 
 ## Variables / Parameters
 

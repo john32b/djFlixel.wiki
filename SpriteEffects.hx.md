@@ -2,13 +2,13 @@
 
 Various real-time animated effects that are applied on a bitmap.
 
-- Effects can be stacked
-- Collection of predefined customizable effects
-- Add/Remove effects on the fly
+- Effects can be **stacked**
+- Includes a set of **predefined customizable** effects
+- Ability to **Add/Remove** effects on the fly
 
-### Effects
 
-#### **Wave**
+
+## **Wave**
 
 ![Wave effect](https://i.imgur.com/wyDacha.gif)
 
@@ -23,13 +23,15 @@ Parameters:
 - Plus **extra parameters**, see below
 
 
-#### **Dissolve**
+
+
+## **Dissolve**
 
 ![Dissolve Effect](https://i.imgur.com/UdoXlr7.gif)
 
 Box dissolve off/on the sprite.
 
-ID = `dissolve`
+**ID** = `dissolve`
 
 Parameters:
 
@@ -40,74 +42,85 @@ Parameters:
 - Plus **extra parameters**, see below
 
 
-#### **Chroma Split**
+
+
+## **Chroma Split**
 
 ![Chroma Split](https://i.imgur.com/mXxHMCC.gif)
 
 Chroma split like effect with customizable colors:
 
-ID = `split`
+**ID** = `split`
 
 - `width:Int` : Max offset width
 - `color1:Int` : Color of the left split
 - `color2:Int` : Color of the right split
 - Plus **extra parameters**, see below
 
-#### **Noise Line**
+
+
+## **Noise Line**
 
 ![NoiseLine](https://i.imgur.com/jJ7h9GN.gif)
 
-ID = `noiseline`
+**ID** = `noiseline`
 
 Parameters:
 
--`w0:Int` : Min width of the wave
--`w1:Int` : Max width of the wave
--`h0:Int` :  Line Height
--`h1:Int` : Max Line Height **( applies if FX1 | FX2 )**
+- `w0:Int` : Min width of the wave
+- `w1:Int` : Max width of the wave
+- `h0:Int` :  Line Height
+- `h1:Int` : Max Line Height **( applies if FX1 | FX2 )**
 - `FX1:Bool` :  If **true**, RANDOM Height, from h0 to h1
 - `FX2:Bool` : MATCH **height** to the tween, **YOU MUST HAVE SET time>0** , h0 doesn't matter
 - Plus **extra parameters**, see below
 
-#### **Noise Box**
+
+
+## **Noise Box**
 
 ![NoiseBox](https://i.imgur.com/ZzPz3zN.gif)
 
-ID = `noisebox`
+**ID** = `noisebox`
 
 Parameters:
 
--`w:Int` : Size of the noise box
+- `w:Int` : Size of the noise box
+
+
 - `j1:Int` : Jitter distance start
 - `j2:Int` : Jitter distance end, Set to same value as **j1** for no animation
 - Plus **extra parameters**, see below
 
-#### **Blink**
+## **Blink**
 
 ![Blink](https://i.imgur.com/KWWgMrP.gif)
 
-ID = `blink`
+**ID** = `blink`
 
-Parameters:
+**Parameters**:
 
--`open:Bool` : If true will reveal if false, will reverse
+- `open:Bool` : If true will reveal if false, will reverse
+
+
 - Plus **extra parameters**, see below
 
-#### **Mask**
+## **Mask**
 
 Punches a hole or reverses alpha to the effect stack
 
 ID = `mask`
 
-Parameters:
+**Parameters**:
 
--`colorBG:Int` : Color of the inverted alpha, *(black)*
--`colorMask:Int` : Turn this color to alpha 0, Only active if flag **all** is false
+- `colorBG:Int` : Color of the inverted alpha, *(black)*
+- `colorMask:Int` : Turn this color to alpha 0, Only active if flag **all** is false
 - `all:Bool` : If true, then all colored pixels will turn to alpha 0
 
 
 
-#### **Extra Parameters**
+
+## **Extra Parameters**
 
 Some effects have additional extra parameters regarding times and tweens. Be sure to actually check the code/comments of `SpriteEffects.hx` to see which effects support what fields. :sweat_smile:
 
@@ -126,9 +139,9 @@ Takes 2 parameters
 
 - `im:FlxGraphicAsset`: Image source to use as source
 - `sheet:Dynamic`: If you want to load a tile portion of the source image :;
-	- `tw:Int` : TileWidth 
-	- `th:Int` : TileHeight
-	- `frame:Int` : The frame to get
+  - `tw:Int` : TileWidth 
+  - `th:Int` : TileHeight
+  - `frame:Int` : The frame to get
 
 
 #### `addEffect(effect,params,callback):SpriteFX`
@@ -149,12 +162,11 @@ If you captured the effect, you can pass it to this list to destroy it.
 
 #### `removeEffectID(id)`
 
-When you are adding effects you can set a custom string field in the parameters named **`id`** Once you give it a name, you can call this function to remove the effect from the stack. This way you don't have to capture the effect and it's faster.  
-**BE CAREFUL** and make sure the `id` is unique.
+When you are adding effects you can set a custom string field in the parameters named **`id`** Once you give it a name, you can call this function to remove the effect from the stack. This way you don't have to capture the effect and it's faster.  **BE CAREFUL** , make sure the `id` is unique.
 
 Also if you use call this with `all` as parameter, it will remove ALL the effects.
 
-- `id:String`: ID of the effect to remove, or `all` to remove them all
+- `id:String `: ID of the effect to remove, or `all` to remove them all
 
 ## Variables
 

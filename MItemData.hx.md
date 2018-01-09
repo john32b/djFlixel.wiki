@@ -82,9 +82,9 @@ Label text and a number selection from a range. Increments can be custom, so you
 **Extra Parameters** :: 
 
 - `pool:Array<Float>`Stores the range of the selector. **e.g. [0,10] will lock the number selection from 0 to 10*
--  `current:Float` Stores the currently selected number. You can read this value to get what is selected from the slider. **[Default to lowest range]**
+- `current:Float` Stores the currently selected number. You can read this value to get what is selected from the slider. **[Default to lowest range]**
 - `step:Float` The step increment when menu item gets a `left/right` trigger from controls. **[Default = 1]**
--  `loop:Bool` if true then the value will loop at the limits
+- `loop:Bool` if true then the value will loop at the limits
 
 ---
 
@@ -104,4 +104,4 @@ Label Text and a string selection from a pool of available strings to choose fro
 
  - `pool:Array<String>`: The available elements to select from. *e.g. :* `["one","two","three"]`
  - `current:Int`: The Index of the currently selected element from the `pool` array. **[Default = 0]**
- -  `loop:Bool` if true then the value will loop at the limits
+ - `loop:Bool` if true then the value will loop at the limits

@@ -13,9 +13,11 @@
 
 *  Install with `haxelib git djFlixel  https://github.com/johndimi/djFlixel dev`
 
-	
+
+
+
 ## Quick rundown
-	
+
 `Entry Class`
 **djFlixel** provides a class to handle game loading and initializing parameters `MainTemplate.hx`. All you have to do is override that class and declare the initial state and other parameters.
 ```haxe
@@ -27,13 +29,13 @@ class Main extends MainTemplate {
 }
 ```
 
-`Settings File`
+**`Settings File`**
 **djFlixel** uses a JSON file `params.json` to read settings data. It stores some system parameters, like the initial sound volume.This file is read every time the game starts. You can put your own custom data nodes in that file and use it as a general settings file for your game. It is very useful in development, since you can have your game objects read from that JSON file, so you can edit the JSON variables, reload the game, and see the results without recompiling the whole game.
 
-`include.xml`
+**`include.xml`**
 Note that **djFlixel** comes with a project `include.xml` file. It declares some library specific flags but also declares some flixel parameters. This file is automatically included when you call `<haxelib name="djFlixel"/>` in your main `Project.xml` file. *(More info on the wiki)*
 
-`New Project`
+**`New Project`**
 The best way to set up a new project ready to go is to copy the **template** project folder that sits in the root folder of the library
 
 
@@ -44,19 +46,19 @@ The best way to set up a new project ready to go is to copy the **template** pro
 - [**`CTRL.hx`**](CTRL.hx) Static class that offers control handling
 - **`SAVE.hx`** Static class that offers game saving/loading functionality
 
-**Featured objects** and tools that provide GUI related objects and utilites :
+**Featured objects** and tools that provide GUI related objects and utilities :
 
 - **[`FlxMenu`](FlxMenu.hx)** , simple to use , full featured Menu System
 
 - **[`FlxAutoText`](FlxAutoText.hx)**, versatile Autotype with tag support
 
 - Vertical List Menu Family :
-	- [`VListBase`](VListBase.hx)
-	- [`VListNav`](VListNav.hx)
-	- [`VListMenu`](VListMenu.hx)
+  - [`VListBase`](VListBase.hx)
+  - [`VListNav`](VListNav.hx)
+  - [`VListMenu`](VListMenu.hx)
 
 - Various Sprite and Screen Effects. More info in the examples folder.
-	- [`SpriteEffects`](SpriteEffects.hx)
+  - [`SpriteEffects`](SpriteEffects.hx)
 
 ## IN DEVELOPMENT
 
@@ -64,4 +66,3 @@ Please note that the library is in development, some classes might change, docum
 
 ---
 Author: John Dimitriadis, <johndimi@outlook.com>, twitter<[@jondmt](https://twitter.com/jondmt)>
-

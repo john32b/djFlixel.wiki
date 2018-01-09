@@ -55,7 +55,8 @@ Search the menu for an menu item with a target `SID` and change its parameters, 
 list.item_updateData("toggle1",{current:false});
 ```
 
-### `getCurrentItemData():MItemData`
+### getCurrentItemData():MItemData`
+
 Returns the current highlighted menu item data.  `null` if no menu item is focused.
 
 
@@ -76,5 +77,3 @@ Pointer to the currently loaded page data `readonly`
 ### `styleMenu:StyleVLMenu`
 
 Style for the menu, this style object is a super set of `StyleVLBase` and `StyleVLNav`, check `Styles.hx` for more info
-
-

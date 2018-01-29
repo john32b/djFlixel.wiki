@@ -45,7 +45,7 @@ class Main extends MainTemplate {
 
 ### Settings File :
 
-**djFlixel** uses a JSON file `params.json` to store and read user data and some system parameters, like the initial sound volume. (*File is in assets/data/params.json*). When the game loads the JSON file is read, translated to an object and passed to a global variable for immediate access in `FLS.JSON`
+**djFlixel** uses a JSON file `params.json` to store and read user data and some system parameters, like the initial sound volume. (*File is in assets/data/params.json*). When the game loads, the JSON file is read, parsed to an object and passed to a global variable for immediate access in `FLS.JSON`
 
 This file is read every time the game starts. You can put your own custom data nodes in that file and use it as a general settings file for your game. It is very useful in development, since you can have your game objects read from that JSON file, so you can edit the JSON variables, reload the game, and see the results without recompiling the whole project again.
 
@@ -58,8 +58,8 @@ The best way to set up a new project with djFlixel ready to go is to copy the **
 
 ## Classes Documentation
 
-- **`FLS.hx`** - Global system functions (**FL**ixel **S**ystem), *Handles other djFlixel classes*
-- **`SND.hx`** - Static class that offers sound loading and playing
+- [**`FLS.hx`**](FLS.hx) - Global system functions (**FL**ixel **S**ystem), *Handles other djFlixel classes*
+- [**`SND.hx`**](SND.hx) - Static class that offers sound loading and playing
 - [**`CTRL.hx`**](CTRL.hx) - Static class that offers control handling
 - **`SAVE.hx`** - Static class that offers game saving/loading functionality
 - **[`Project.xml`](Project.xml)** - djFlixel specific defines and infos.

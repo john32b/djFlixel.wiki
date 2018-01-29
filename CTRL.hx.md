@@ -1,6 +1,6 @@
 ## CTRL 
 
-Static class helper for **Controls**, you can access this from anywhere in your codebase. Offers a simple and standard way of quickly getting control input.
+Static class helper for **Input Functionalities**, you can access this from anywhere in your codebase. Offers a simple and standard way of quickly getting control input.
 
 ### Features
 
